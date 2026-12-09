@@ -1,6 +1,6 @@
 ### Bùi Long Vũ
 
-Frontend engineer who ships Web3 products: trading screens that keep up with a hundred socket events a second, and lately, Bitcoin light clients that let other chains check Bitcoin for themselves.
+Fullstack engineer who ships Web3 products: trading screens that keep up with a hundred socket events a second, and lately, Bitcoin light clients that let other chains check Bitcoin for themselves.
 
 **Building now**
 
