@@ -12,7 +12,7 @@ Fullstack engineer who ships Web3 products: trading screens that keep up with a 
 
 | When | What |
 | --- | --- |
-| 2026 – now | **Fullstack developer, OpenReach.** AI concierge products for hotels and an AI-assisted project tool: Nuxt and Vue fronts on Express, GraphQL and Sequelize backends, with LLM features built on the OpenAI and Anthropic APIs. Also a game platform's backend (Prisma) and a Cocos Creator puzzle game. |
+| 2026 – now | **Fullstack developer, OpenReachTech.** Product work end to end, from Nuxt and Vue front ends to Express, GraphQL and Sequelize back ends, plus a game platform's backend and a Cocos Creator puzzle game. |
 | 2024 – 2026 | **Frontend developer, Giong Network (Merchize).** Dex3, later Lamboo: a memecoin DEX on Solana. Token pages, copy trading, wallets, deposits and withdrawals, TradingView charts, real-time feeds. |
 | 2023 – 2024 | **Full-stack developer, RikkeiSoft.** MetaCV, a Web3 HR platform: job posting and application flows, an admin CMS. Next.js, Apollo GraphQL, MySQL. |
 
